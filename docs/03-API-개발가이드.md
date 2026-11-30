@@ -4,6 +4,8 @@
 
 관련 문서: [README](../README.md) · [연동 가이드(호출 예제)](04-연동-가이드.md) · [요금과 이용조건](05-요금과-이용조건.md) · [주요 기능](02-주요-기능.md) · [자주 묻는 질문](06-자주-묻는-질문.md)
 
+![미수캐치 업체 조회 API 안내 (4)](../images/company-lookup-api-guide-04.png)
+
 ## 이 문서가 맞는 경우와 맞지 않는 경우
 
 | 이런 경우에 읽으세요 | 이런 경우에는 맞지 않습니다 |
@@ -47,6 +49,8 @@ curl -H "X-API-Key: YOUR_API_KEY" "https://misucatch.com/api/v1/search?q=0000000
 | 요청 한도 | 분당 120회 |
 | 포인트 부족 | HTTP 402 |
 | 일일 한도 초과 | HTTP 429 |
+
+![사업자등록번호 업체 조회 안내 (3)](../images/business-number-lookup-guide-03.png)
 
 ## 엔드포인트
 
