@@ -4,8 +4,6 @@
 
 관련 문서: [README](../README.md) · [연동 가이드(호출 예제)](04-연동-가이드.md) · [요금과 이용조건](05-요금과-이용조건.md) · [주요 기능](02-주요-기능.md) · [자주 묻는 질문](06-자주-묻는-질문.md)
 
-![미수캐치 업체 조회 API 안내 (4)](../images/company-lookup-api-guide-04.png)
-
 ## 이 문서가 맞는 경우와 맞지 않는 경우
 
 | 이런 경우에 읽으세요 | 이런 경우에는 맞지 않습니다 |
@@ -50,11 +48,11 @@ curl -H "X-API-Key: YOUR_API_KEY" "https://misucatch.com/api/v1/search?q=0000000
 | 포인트 부족 | HTTP 402 |
 | 일일 한도 초과 | HTTP 429 |
 
-![사업자등록번호 업체 조회 안내 (3)](../images/business-number-lookup-guide-03.png)
-
 ## 엔드포인트
 
 ### 1. 업체 검색: `GET /api/v1/search`
+
+![업체 검색 API 엔드포인트·요금·요청 파라미터 정리](../images/api/misucatch_search.png)
 
 | 항목 | 내용 |
 |---|---|
@@ -104,6 +102,8 @@ curl -H "X-API-Key: YOUR_API_KEY" "https://misucatch.com/api/v1/search?q=0000000
 
 ### 2. 업체 상세: `GET /api/v1/businesses/:publicId`
 
+![업체 상세 API 엔드포인트·요금·요청 파라미터 정리](../images/api/misucatch_business_detail.png)
+
 | 항목 | 내용 |
 |---|---|
 | 경로 변수 | `publicId` (검색 응답의 `items[].publicId`) |
@@ -140,6 +140,8 @@ curl -H "X-API-Key: YOUR_API_KEY" "https://misucatch.com/api/v1/search?q=0000000
 
 ### 3. 신고 제출: `POST /api/v1/reports`
 
+![신고 제출 API 엔드포인트·요금·요청 파라미터 정리](../images/api/misucatch_report_create.png)
+
 | 항목 | 내용 |
 |---|---|
 | 본문(JSON) | `{ businessPublicId, reportType, content }` |
@@ -151,6 +153,8 @@ curl -H "X-API-Key: YOUR_API_KEY" "https://misucatch.com/api/v1/search?q=0000000
 이 호출은 실제 신고를 접수합니다. 시험 삼아 호출하지 마세요. 웹 화면의 신고 정책에 따르면 같은 업체에 대해 서로 다른 회원의 신고가 3건 이상 쌓여야 정식 접수되고, 운영 검수를 거쳐 중립 표현으로 공개되며, 허위·반복 신고는 이용 제한 대상이 될 수 있습니다(이용약관 제7조). API 신고에도 같은 기준이 적용되는지는 공개 문서에서 확인하지 못했습니다.
 
 ### 4. 포인트 잔액: `GET /api/v1/me/balance`
+
+![포인트 잔액 API 엔드포인트·요금·요청 파라미터 정리](../images/api/misucatch_balance.png)
 
 응답은 `{ ok, data: { balance } }` 구조입니다. 검색을 반복 호출하기 전에 잔액을 확인하는 용도로 쓸 수 있습니다.
 
