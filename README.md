@@ -121,6 +121,16 @@ curl -H "X-API-Key: YOUR_API_KEY" "https://misucatch.com/api/v1/search?q=0000000
 | 신고·정정 처리 정책 | https://misucatch.com/legal/report-policy |
 | 문의 | info@codeline.kr |
 
+## 화면으로 보기
+
+![사업자등록번호로 업체 조회하는 순서](images/business-number-lookup-guide-02.png)
+
+![업체 조회 API 호출 정리](images/company-lookup-api-guide-01.png)
+
+![사기 피해사례 검색과 번호 확인 순서](images/fraud-case-search-number-check-01.png)
+
+![거래 전 미수금 예방 점검표](images/unpaid-bills-prevention-guide-02.png)
+
 ## 키워드
 
 미수캐치, 미수캐치 사용법, 업체 정보 조회, 거래 전 업체 확인, 사업자등록번호 조회, 법인번호 조회, 미수금 방지, 거래처 신용 확인, 업체 조회 사이트, 사기 피해사례 검색, 스팸번호 조회, 업체 소명, 정정 요청, 업체 조회 API, 사업자 조회 API
