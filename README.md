@@ -121,6 +121,10 @@ curl -H "X-API-Key: YOUR_API_KEY" "https://misucatch.com/api/v1/search?q=0000000
 | 신고·정정 처리 정책 | https://misucatch.com/legal/report-policy |
 | 문의 | info@codeline.kr |
 
+## 활용 글 모음
+
+기능별 사용 순서와 연동 방법을 풀어 쓴 글 11편은 [posts 목록](posts/README.md)에서 볼 수 있습니다.
+
 ## 화면으로 보기
 
 ![사업자등록번호로 업체 조회하는 순서](images/business-number-lookup-guide-02.png)
